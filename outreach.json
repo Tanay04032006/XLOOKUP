@@ -1,0 +1,82 @@
+[
+  {
+    "id": "A01",
+    "role": "Retail operations",
+    "messages": [
+      {"subject":"A daily view of pickup and delivery exceptions","body":"Walmart's global e-commerce sales rose 24% in Q4 FY2026. Would it be useful to compare how store teams spot pickup and delivery exceptions during a shift? I can share a one-page example organized by store, order channel, and next action."},
+      {"subject":"Re: A daily view of pickup and delivery exceptions","body":"A simple starting point would be to separate orders that need local action from issues that should go to a central team. Is there someone who owns that handoff and would be open to a quick comparison?"},
+      {"subject":"Re: A daily view of pickup and delivery exceptions","body":"I'll close the loop here. If pickup and delivery handoffs come up in a future review, I'd be happy to send the sample view for your team to look over."}
+    ],
+    "review": "The growth figure is quarterly and global. The proposed store-level pilot makes no claim about Walmart's internal processes."
+  },
+  {
+    "id": "A02",
+    "role": "Digital commerce operations",
+    "messages": [
+      {"subject":"Warehouse and digital handoffs","body":"Costco reported about $27 billion in digitally enabled sales in FY2025. Would a small example of how to organize warehouse-fulfilled order exceptions be relevant to your team? It would show who owns each next step and when an issue needs escalation."},
+      {"subject":"Re: Warehouse and digital handoffs","body":"One question I'd start with is which exceptions a warehouse can resolve locally and which need a digital support team. Would a short example using that split be worth sending over?"},
+      {"subject":"Re: Warehouse and digital handoffs","body":"I'll leave it there. If warehouse-to-digital handoffs are something you review later, I'm happy to share the example."}
+    ],
+    "review": "Keeps Costco's reported digitally enabled definition and does not equate it with all e-commerce or only warehouse-fulfilled sales."
+  },
+  {
+    "id": "A03",
+    "role": "Same-day fulfillment operations",
+    "messages": [
+      {"subject":"Same-day order handoffs at the store","body":"Target reported that same-day delivery through Target Circle 360 grew more than 30% in Q4 FY2025. Would it be useful to see a mockup that groups handoff exceptions by store and gives each one a clear owner?"},
+      {"subject":"Re: Same-day order handoffs at the store","body":"I'd start with the point where a picked order passes to delivery. A small exception list could help define what the store handles and what goes to delivery support. Would that be relevant to your team?"},
+      {"subject":"Re: Same-day order handoffs at the store","body":"I'll close the thread. If you revisit same-day handoffs later, I can share the store-level mockup for a quick look."}
+    ],
+    "review": "Preserves the Q4 period, Circle 360 channel, and more-than qualifier. It proposes a mockup rather than asserting problems."
+  },
+  {
+    "id": "A04",
+    "role": "E-commerce operations",
+    "messages": [
+      {"subject":"A way to compare pickup and delivery workflows","body":"Kroger reported 17% FY2025 e-commerce sales growth excluding specified fulfillment exits, the Vitacost sale, and the Ship Marketplace shutdown. Would it help to compare pickup and delivery exceptions in a small store sample? I can share a starting layout for the comparison."},
+      {"subject":"Re: A way to compare pickup and delivery workflows","body":"I'd keep pickup and delivery separate so teams can see where an exception needs store action versus central support. Is there a specific handoff that would make a more useful example?"},
+      {"subject":"Re: A way to compare pickup and delivery workflows","body":"I'll leave this here. If a store comparison becomes relevant, I'm happy to send a sample you can scan on your own."}
+    ],
+    "review": "Retains the exclusions on Kroger's adjusted e-commerce growth. Pickup versus delivery is a proposed comparison."
+  },
+  {
+    "id": "A05",
+    "role": "Grocery retail operations",
+    "messages": [
+      {"subject":"A store-level view for promotion follow-up","body":"Albertsons reported 3.5% growth in FY2025 net sales and other revenue. Would it be useful to see a simple way to track whether a promotion is ready across a small group of stores, including stock and display checks?"},
+      {"subject":"Re: A store-level view for promotion follow-up","body":"I'd make the example narrow enough for a store lead to use during an existing walkthrough. Each exception would have an owner and a next action. Would a sample be worth sending?"},
+      {"subject":"Re: A store-level view for promotion follow-up","body":"I'll close the loop. If a future promotion would be a good time to try a shared store checklist, I can send the example whenever it is useful."}
+    ],
+    "review": "Names the complete reported metric. Proposes a checklist and does not attribute sales growth to promotions."
+  },
+  {
+    "id": "A06",
+    "role": "Omnichannel operations",
+    "messages": [
+      {"subject":"Comparing online order exceptions across banners","body":"Ahold Delhaize's online sales grew 13.3% at constant exchange rates in FY2025. Would a sample view for comparing online order exceptions across banners be useful? The comparison could use shared categories while letting each team keep its own escalation rules."},
+      {"subject":"Re: Comparing online order exceptions across banners","body":"I'd start with a single handoff, such as a substitution that needs approval, to make the comparison easy to review. Would you have a better first example?"},
+      {"subject":"Re: Comparing online order exceptions across banners","body":"I'll leave it there. If cross-banner comparisons come up again, I can share the outline so you can see whether it fits."}
+    ],
+    "review": "Keeps the constant-exchange-rate qualifier. Cross-banner exception categories are a proposal."
+  },
+  {
+    "id": "A07",
+    "role": "Field and store operations",
+    "messages": [
+      {"subject":"Store visit follow-up for district leads","body":"Dollar General reported 3% same-store sales growth in FY2025. Would a weekly view of unresolved store-visit tasks be useful for a district team? I can show a small example using shelf and promotion checks."},
+      {"subject":"Re: Store visit follow-up for district leads","body":"A useful pilot might track one visit item from first observation to closure. That would give the district lead a simple way to spot what still needs an owner. Would a sample help?"},
+      {"subject":"Re: Store visit follow-up for district leads","body":"I'll close the loop. If you review store-visit routines later, I'd be glad to share the sample."}
+    ],
+    "review": "Keeps the same-store scope. It does not imply missed tasks or suggest the reporting view drove growth."
+  },
+  {
+    "id": "A09",
+    "role": "Beverage field sales",
+    "messages": [
+      {"subject":"Tracking retail execution for poppi","body":"PepsiCo completed its acquisition of poppi in May 2025. Would it be helpful to see a field-sales tracker for shelf placement, availability, and retailer follow-up for the brand? I can share a small mockup with sample stores."},
+      {"subject":"Re: Tracking retail execution for poppi","body":"The mockup could start with one retailer and distinguish a missing placement from a temporary stock issue. That would help frame what a field rep should check on the next visit. Worth a look?"},
+      {"subject":"Re: Tracking retail execution for poppi","body":"I'll leave it here. If a retail execution review comes up, I'm happy to pass along the mockup for reference."}
+    ],
+    "review": "The completed acquisition and month are sourced. No assertions about retailer commitments, placement, or distribution are made."
+  }
+]
